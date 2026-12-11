@@ -1,0 +1,8 @@
+# Roles ship with the company layer; the customer fills in people.
+roles:
+  owner:
+    may: ["*"]
+  buyer:
+    may: [start, review, correct, approve:message-external, approve:escalations]
+  viewer:
+    may: []

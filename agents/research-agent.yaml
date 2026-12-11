@@ -1,0 +1,8 @@
+# Recommended agent. The customer fills in its account and endpoint.
+id: research-agent
+kind: agent
+title: Research and outreach agent
+handles: [shortlist, draft, send]
+adapter: { type: mcp, token: "secret://AGENT_RESEARCH_TOKEN" }
+rank: 1
+limits: { concurrent: 3 }

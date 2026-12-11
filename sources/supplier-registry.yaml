@@ -1,0 +1,6 @@
+id: supplier-registry
+connector: file
+config: { path: data/suppliers.json }   # the customer fills in its own registry
+queries:
+  by_domain: { find: { domain: "{{domain}}" } }
+  search: { filter: { category: "{{category}}", region: "{{region}}" } }

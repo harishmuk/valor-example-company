@@ -1,0 +1,5 @@
+id: requests
+connector: file
+config: { path: data/requests.json }
+queries:
+  open: { filter: { status: open } }

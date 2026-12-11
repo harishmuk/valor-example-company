@@ -1,0 +1,10 @@
+# Starts a run for each new purchase request. The customer chooses the goal and turns it on.
+id: new-request
+source: requests
+query: open
+every: 1m
+dedupe_key: id
+start:
+  goal: "{{fill}}"
+  input_from_item: { category: category, region: region }
+enabled: false

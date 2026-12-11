@@ -1,0 +1,6 @@
+id: mail
+connector: mailpit
+config: { api: "secret://VALOR_MAIL_API" }
+queries:
+  sent: { from: "{{from}}", to: "{{to}}" }
+  replies: { from: "{{from}}" }

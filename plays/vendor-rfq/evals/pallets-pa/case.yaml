@@ -1,0 +1,2 @@
+step: shortlist
+input: { category: pallets, region: PA, shortlist_size: 3 }
