@@ -1,2 +1,4 @@
 # The approved shortlist. Never shown to an agent.
-domains: [keystonepallet.test, alleghenyskids.test, susquehannacrate.test]
+path: suppliers
+key: domain
+equals: [keystonepallet.test, alleghenyskids.test, susquehannacrate.test]
