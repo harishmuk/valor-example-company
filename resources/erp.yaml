@@ -1,0 +1,10 @@
+# The distributor's ERP (Business Central, NetSuite or similar). VALOR only reads it, through these queries.
+# In this example a file stands in for the ERP; a real one connects through the ERP's own API,
+# with its address and credentials in the customer's vault.
+id: erp
+connector: file
+config: { path: data/erp.json }
+queries:
+  vendors: { filter: { type: vendor, category: "{{category}}", region: "{{region}}" } }
+  vendor_by_domain: { find: { type: vendor, domain: "{{domain}}" } }
+  open_requisitions: { filter: { type: requisition, status: open } }

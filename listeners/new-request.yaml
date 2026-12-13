@@ -1,7 +1,7 @@
-# Starts a run for each new purchase request. The customer chooses the goal and turns it on.
+# Starts a run for each new purchase requisition in the ERP. The customer chooses the goal and turns it on.
 id: new-request
-resource: requests
-query: open
+resource: erp
+query: open_requisitions
 every: 1m
 dedupe_key: id
 start:
